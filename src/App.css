@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.landing-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+.title {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  gap: 20px;
+}
+
+.primary-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  background-color: white;
+  color: #333;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background-color: #ddd;
+}
+
+.secondary-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.board-container {
+  padding: 30px;
+}
+
+.board-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.columns-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.column {
+  background-color: #f4f4f4;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+}
+
+.task-card {
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+.add-task-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-task-section input {
+  padding: 8px;
+  width: 250px;
+}
+
+.add-task-section button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
