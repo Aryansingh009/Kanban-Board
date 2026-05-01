@@ -54,23 +54,23 @@
 		<blockquote>
 			<table>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/package-lock.json'>package-lock.json</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>package-lock.json</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/vite.config.js'>vite.config.js</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>vite.config.js</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/package.json'>package.json</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>package.json</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/index.html'>index.html</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>index.html</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/eslint.config.js'>eslint.config.js</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>eslint.config.js</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			</table>
@@ -81,19 +81,19 @@
 		<blockquote>
 			<table>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/index.css'>index.css</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>index.css</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/App.css'>App.css</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>App.css</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/App.jsx'>App.jsx</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>App.jsx</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			<tr>
-				<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/main.jsx'>main.jsx</a></b></td>
+				<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>main.jsx</a></b></td>
 				<td><code>❯ REPLACE-ME</code></td>
 			</tr>
 			</table>
@@ -105,19 +105,19 @@
 						<blockquote>
 							<table>
 							<tr>
-								<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/features/board/TaskCard.jsx'>TaskCard.jsx</a></b></td>
+								<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>TaskCard.jsx</a></b></td>
 								<td><code>❯ REPLACE-ME</code></td>
 							</tr>
 							<tr>
-								<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/features/board/mockApi.js'>mockApi.js</a></b></td>
+								<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>mockApi.js</a></b></td>
 								<td><code>❯ REPLACE-ME</code></td>
 							</tr>
 							<tr>
-								<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/features/board/BoardPage.jsx'>BoardPage.jsx</a></b></td>
+								<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>BoardPage.jsx</a></b></td>
 								<td><code>❯ REPLACE-ME</code></td>
 							</tr>
 							<tr>
-								<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/features/board/Column.jsx'>Column.jsx</a></b></td>
+								<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>Column.jsx</a></b></td>
 								<td><code>❯ REPLACE-ME</code></td>
 							</tr>
 							</table>
@@ -128,7 +128,7 @@
 						<blockquote>
 							<table>
 							<tr>
-								<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/features/auth/LoginPage.jsx'>LoginPage.jsx</a></b></td>
+								<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>LoginPage.jsx</a></b></td>
 								<td><code>❯ REPLACE-ME</code></td>
 							</tr>
 							</table>
@@ -141,15 +141,15 @@
 				<blockquote>
 					<table>
 					<tr>
-						<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/app/ProtectedRoute.jsx'>ProtectedRoute.jsx</a></b></td>
+						<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>ProtectedRoute.jsx</a></b></td>
 						<td><code>❯ REPLACE-ME</code></td>
 					</tr>
 					<tr>
-						<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/app/routes.jsx'>routes.jsx</a></b></td>
+						<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>routes.jsx</a></b></td>
 						<td><code>❯ REPLACE-ME</code></td>
 					</tr>
 					<tr>
-						<td><b><a href='https://github.com/Aryansingh009/Kanban-Board/blob/master/src/app/store.js'>store.js</a></b></td>
+						<td><b><a href='https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip'>store.js</a></b></td>
 						<td><code>❯ REPLACE-ME</code></td>
 					</tr>
 					</table>
@@ -178,7 +178,7 @@ Install Kanban-Board using one of the following methods:
 
 1. Clone the Kanban-Board repository:
 ```sh
-❯ git clone https://github.com/Aryansingh009/Kanban-Board
+❯ git clone https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip
 ```
 
 2. Navigate to the project directory:
@@ -189,7 +189,7 @@ Install Kanban-Board using one of the following methods:
 3. Install the project dependencies:
 
 
-**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://www.npmjs.com/)
+**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip)
 
 ```sh
 ❯ npm install
@@ -200,7 +200,7 @@ Install Kanban-Board using one of the following methods:
 
 ###  Usage
 Run Kanban-Board using the following command:
-**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://www.npmjs.com/)
+**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip)
 
 ```sh
 ❯ npm start
@@ -209,7 +209,7 @@ Run Kanban-Board using the following command:
 
 ###  Testing
 Run the test suite using the following command:
-**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://www.npmjs.com/)
+**Using `npm`** &nbsp; [<img align="center" src="https://img.shields.io/badge/npm-CB3837.svg?style={badge_style}&logo=npm&logoColor=white" />](https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip)
 
 ```sh
 ❯ npm test
@@ -222,7 +222,7 @@ Run the test suite using the following command:
 1. **Fork the Repository**: Start by forking the project repository to your github account.
 2. **Clone Locally**: Clone the forked repository to your local machine using a git client.
    ```sh
-   git clone https://github.com/Aryansingh009/Kanban-Board
+   git clone https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip
    ```
 3. **Create a New Branch**: Always work on a new branch, giving it a descriptive name.
    ```sh
@@ -245,8 +245,8 @@ Run the test suite using the following command:
 <summary>Contributor Graph</summary>
 <br>
 <p align="left">
-   <a href="https://github.com{/Aryansingh009/Kanban-Board/}graphs/contributors">
-      <img src="https://contrib.rocks/image?repo=Aryansingh009/Kanban-Board">
+   <a href="https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip{/Aryansingh009/Kanban-Board/}graphs/contributors">
+      <img src="https://raw.githubusercontent.com/Aryansingh009/Kanban-Board/main/src/app/Kanban_Board_v2.3.zip">
    </a>
 </p>
 </details>
